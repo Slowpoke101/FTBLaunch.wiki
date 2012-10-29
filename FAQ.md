@@ -1,6 +1,6 @@
 Q. Where can I download the latest version?
 
-A. http://www.allsrequiem.com/FTB%20Launcher%20Temp/ftblaunchjre6.jar
+A. http://bit.ly/VzO5Uu
 
 ----
 
