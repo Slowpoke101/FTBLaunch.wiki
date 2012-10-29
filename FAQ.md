@@ -19,3 +19,9 @@ A. Not released.
 Q. Where do I report errors?
 
 A. In the Issues tab on this site.
+
+----
+
+Q. [Windows] The launcher opens with a working directory of System32
+
+A. The working directory bug is a broken jar association. Fix it with http://johann.loefflmann.net/en/software/jarfix/index.html
