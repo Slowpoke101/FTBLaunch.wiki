@@ -4,9 +4,17 @@ A. http://bit.ly/VzO5Uu
 
 ----
 
+Q. How do I run it?
+
+A. The launcher is a Jar file, so if executing it normally does not work, in a command prompt, go to the directory the launcher is in and type the following command. The third parameter should be whatever the launcher is actually named.
+
+```
+java -jar launcher.jar
+```
+
 Q. What's the difference between pack A and pack B?
 
-A. The installed mods are different. Neither pack is the official FTB Mod pack though.
+A. The installed mods are different. Pack A has 13 mods while pack B has 16, according to the title screen. Neither pack is the official FTB Mod pack though. Both packs are for testing purposes.
 
 ----
 
