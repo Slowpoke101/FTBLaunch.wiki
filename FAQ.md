@@ -20,7 +20,7 @@ java -jar launcher.jar
 
 Q. What's the difference between pack A and pack B?
 
-A. The installed mods are different. Pack A has 13 mods while pack B has 16, according to the title screen. Neither pack is the official FTB Mod pack though. Both packs are for testing purposes. Neither of these are the official FTB Mod pack.
+A. The installed mods are different. Pack A has 13 mods while pack B has 16, according to the title screen. Neither pack is the official FTB Mod pack though. Both packs are for testing purposes.
 
 ----
 
