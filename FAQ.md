@@ -2,6 +2,8 @@
 
 This alpha release is released for stress testing the launcher for bugs before the official modpack release. You will most probably come across issues. There are packs FTBa and FTBb which contain various mods for testing the launcher. These packs were not designed with playability in mind. Sorry if you were expecting an actual release.
 
+**Frequently Asked Questions**
+
 Q. Where can I download the latest version?
 
 A. http://bit.ly/VzO5Uu
