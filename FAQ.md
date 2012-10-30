@@ -1,4 +1,4 @@
-**Remember, this is an alpha release of the launcher. The actual mod pack is not yet released.**
+**Remember, this is only the alpha release of the launcher. The actual mod pack is not yet released.**
 
 Q. Where can I download the latest version?
 
@@ -25,6 +25,10 @@ Q. Where is the official FTB Mod pack?
 A. Not released.
 
 ----
+
+Q. No seriously, where is the official mod pack
+
+A. Seriously, it's not released. Be patient.
 
 Q. Where do I report errors?
 
