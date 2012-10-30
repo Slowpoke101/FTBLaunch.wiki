@@ -30,6 +30,8 @@ Q. No seriously, where is the official mod pack
 
 A. Seriously, it's not released. Be patient.
 
+----
+
 Q. Where do I report errors?
 
 A. In the Issues tab on this site.
