@@ -6,7 +6,7 @@ This alpha release is released for stress testing the launcher for bugs before t
 
 Q. Where can I download the latest version?
 
-A. http://tinyurl.com/9a895t7 (old link: http://bit.ly/VzO5Uu)
+A. http://tinyurl.com/codx8lv (old link: http://bit.ly/VzO5Uu)
 
 ----
 
