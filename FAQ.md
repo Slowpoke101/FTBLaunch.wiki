@@ -18,6 +18,8 @@ A. The launcher is a Jar file, so if executing it normally does not work, in a c
 java -jar launcher.jar
 ```
 
+---
+
 Q. Where is the official FTB Mod pack?
 
 A. Not released.
