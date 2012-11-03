@@ -6,7 +6,7 @@ This alpha release is released for stress testing the launcher for bugs before t
 
 Q. Where can I download the latest version?
 
-A. http://tinyurl.com/FTB-Download (Version 0.2.0 Beta)  http://tinyurl.com/ao8jbcp (Version 0.1.2 Beta)
+A. http://www.feed-the-beast.com/beta
 
 ----
 
