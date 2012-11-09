@@ -43,3 +43,9 @@ Q. [Windows] The launcher opens with a working directory of System32
 A. The working directory bug is a broken jar association. Fix it with http://johann.loefflmann.net/en/software/jarfix/index.html
 
 A2. Some people have had success with creating a shortcut to the launcher and running that.
+
+----
+
+Q. I get "[ERROR] From Console: [Fatal Error] :1:3: The markup in the document preceding the root element must be well-formed."
+
+A. Your system time is not correct and/or your timezone is incorrect. Correct the timezone for your location and synchronize your clock to an internet time server.
