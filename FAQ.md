@@ -6,7 +6,7 @@ This alpha release is released for stress testing the launcher for bugs before t
 
 Q. Where can I download the latest version?
 
-A. http://www.feed-the-beast.com/beta
+A. http://www.feed-the-beast.com/
 
 ----
 
@@ -43,6 +43,12 @@ Q. [Windows] The launcher opens with a working directory of System32
 A. The working directory bug is a broken jar association. Fix it with http://johann.loefflmann.net/en/software/jarfix/index.html
 
 A2. Some people have had success with creating a shortcut to the launcher and running that.
+
+----
+
+Q. It won't launch or has problems.
+
+A. There may be issues with your path. Try running the launcher from a new folder named FTB in the root of your drive. In fact, you should be doing this before TRYING ANYTHING ELSE.
 
 ----
 
