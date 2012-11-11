@@ -56,6 +56,8 @@ Q. I get "[ERROR] From Console: [Fatal Error] :1:3: The markup in the document p
 
 A. Your system time is not correct and/or your timezone is incorrect. Correct the timezone for your location and synchronize your clock to an internet time server.
 
+----
+
 Q. Im running MAC OSX and when i launch minecraft I just get a black screen. What is wrong?
 
 A. Most likely you are using java 7. With the current build (1.0.1) that breaks it you need to down grade to v6 for it to work. Check here for instructions on how: http://forum.feed-the-beast.com/index.php?threads/fix-for-launcher-on-mac-minecraft-crashes-immediately.892/
