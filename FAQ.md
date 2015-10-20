@@ -18,18 +18,6 @@ A. The launcher is a Jar file, so if executing it normally does not work, in a c
 java -jar launcher.jar
 ```
 
----
-
-Q. Where is the official FTB Mod pack?
-
-A. Not released.
-
-----
-
-Q. No seriously, where is the official mod pack
-
-A. Seriously, it's not released. Be patient.
-
 ----
 
 Q. Where do I report errors?
@@ -55,9 +43,3 @@ A. There may be issues with your path. Try running the launcher from a new folde
 Q. I get "[ERROR] From Console: [Fatal Error] :1:3: The markup in the document preceding the root element must be well-formed."
 
 A. Your system time is not correct and/or your timezone is incorrect. Correct the timezone for your location and synchronize your clock to an internet time server.
-
-----
-
-Q. Im running MAC OSX and when i launch minecraft I just get a black screen. What is wrong?
-
-A. Most likely you are using java 7. With the current build (1.0.1) that breaks it you need to down grade to v6 for it to work. Check here for instructions on how: http://forum.feed-the-beast.com/index.php?threads/fix-for-launcher-on-mac-minecraft-crashes-immediately.892/
